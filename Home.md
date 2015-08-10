@@ -6,7 +6,7 @@
 
 
 ## Useful tool
-###Mock up
+###UI design tool
 [https://moqups.com/](https://moqups.com/)
 
 
