@@ -15,3 +15,5 @@
 ## What I learn
 ### as-is 분석
 [http://blog.naver.com/lshpro/50176117205](http://blog.naver.com/lshpro/50176117205)
+### CSS : class와 id의 차이
+[http://www.homejjang.com/07/class_id.php](http://www.homejjang.com/07/class_id.php)
