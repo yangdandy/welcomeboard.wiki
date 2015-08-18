@@ -28,3 +28,5 @@
 [http://tympanus.net/codrops/css_reference/](http://tympanus.net/codrops/css_reference/)
 ### Javascript define custom object
 [http://www.javascriptkit.com/javatutors/object.shtml](http://www.javascriptkit.com/javatutors/object.shtml)
+### CSS cubic-bezier
+[http://cubic-bezier.com/#.54,.53,.54,.54](http://cubic-bezier.com/#.54,.53,.54,.54)
