@@ -26,3 +26,5 @@
 [http://www.homejjang.com/07/class_id.php](http://www.homejjang.com/07/class_id.php)
 ### CSS reference
 [http://tympanus.net/codrops/css_reference/](http://tympanus.net/codrops/css_reference/)
+### Javascript define custom object
+[http://www.javascriptkit.com/javatutors/object.shtml](http://www.javascriptkit.com/javatutors/object.shtml)
