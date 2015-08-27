@@ -17,6 +17,8 @@
 ### Web photoshop
 [https://pixlr.com/editor/](https://pixlr.com/editor/)
 
+### Bootsnipp
+[http://www.bootsnipp.com/](http://www.bootsnipp.com/)
 
 
 ## What I learn
